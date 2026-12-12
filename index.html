@@ -501,6 +501,19 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,248,243,
       <img class="project-image project-photo" src="projects/vocal-biomarkers.png" width="896" height="1346" loading="lazy" alt="Presenting the vocal biomarkers research poster at Columbia">
     </article>
     <article class="resume-entry">
+      <h3 class="resume-role">TapVoice: Parkinson’s disease severity progression monitoring</h3>
+      <p class="subline">Final project for <a href="https://personal-health-agent.github.io/" target="_blank" rel="noopener">BINF4070 / COMS4995 (Personal Health Agents Class)</a></p>
+      <details>
+        <summary>Abstract</summary>
+        <p>Two measurable signs of the progression of Parkinson’s disease are changes in voice and tapping. The problem is that clinicians can’t observe the patient in between visits. Our app provides a platform for Parkinson’s patients to collect their tap and voice data daily to monitor and understand their disease progression with context.</p>
+        <p>TapVoice Assistant has two parts: The first is predictive modeling, where we trained a ridge regression model using the mPower dataset to estimate a MDS-UPDRS severity score for Parkinson’s. The second is a health assistant which interprets the patient’s severity score and changes from their baseline, helping them answer questions about their data.</p>
+        <p>After placing strict ethical guardrails on the LLM to avoid clinical interpretations beyond its ability, this system was implemented with RAG to provide plain language explanations, like: "Your pitch this week was 5 Hertz higher than last week, and here's what that measure means."</p>
+        <p>Thirty seconds of voice recordings and tapping a day turns into a record of how a person with Parkinson’s is doing in between their clinical visits.</p>
+      </details>
+      <img class="project-image" src="projects/tapvoice.png" width="1530" height="954" loading="lazy" alt="TapVoice demo with daily voice and tapping data and a doctor visit report">
+      <a href="https://github.com/Evelyn-Ding/ParkinsonsAgent" target="_blank" rel="noopener">View project on GitHub ↗</a>
+    </article>
+    <article class="resume-entry">
       <h3 class="resume-role">SpeakNow: AI Detection of Language Disorders</h3>
       <p class="subline">International Science &amp; Engineering Fair</p>
       <details>
@@ -509,16 +522,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,248,243,
       </details>
       <img class="project-image" src="projects/speaknow.png" width="2048" height="1247" loading="lazy" alt="SpeakNow ISEF board showing the screening model, accuracy results, and mobile app">
       <a href="https://isef.net/project/beha010-speaknow-ai-detection-of-language-disorders" target="_blank" rel="noopener">View ISEF project board ↗</a>
-    </article>
-    <article class="resume-entry">
-      <h3 class="resume-role">TapVoice: Parkinson’s disease severity progression monitoring</h3>
-      <p class="subline">Final project for <a href="https://personal-health-agent.github.io/" target="_blank" rel="noopener">BINF4070 / COMS4995 (Personal Health Agents Class)</a></p>
-      <details>
-        <summary>Abstract</summary>
-        <p>Changes in voice and finger tapping can be difficult for clinicians to observe between visits. We developed <em>TapVoice Assistant</em> to help people with Parkinson’s disease track these changes over time. Each day, users spend 30 seconds recording their voice and completing a finger-tapping task. A predictive model trained on the mPower dataset estimates a symptom severity score. An interactive health assistant helps users interpret their scores, compare them with their personal baseline, and ask questions about their data. Together, these daily check-ins build a record of how symptoms change between clinical visits.</p>
-      </details>
-      <img class="project-image" src="projects/tapvoice.png" width="1530" height="954" loading="lazy" alt="TapVoice demo with daily voice and tapping data and a doctor visit report">
-      <a href="https://github.com/Evelyn-Ding/ParkinsonsAgent" target="_blank" rel="noopener">View project on GitHub ↗</a>
     </article>
   </section>
 
